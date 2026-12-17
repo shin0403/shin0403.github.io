@@ -25,7 +25,7 @@ Email: sjeong306@gatech.edu, shin0403@yonsei.ac.kr
 Integrated M.S./Ph.D. Student<br/>
 Advisor: Prof. Hanjun Kim<br/>
 Specialization: Compiler, Graph processing, GPU<br/>
-March 2019 to Present
+March 2019 to February 2025 
 
 ### [Pohang University of Science and Technology (POSTECH)](http://postech.ac.kr)
 Bachelor of Science(B.S.) in Creative IT Engineering<br/>
